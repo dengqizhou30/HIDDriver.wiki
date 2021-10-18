@@ -1,0 +1,8 @@
+Welcome to the HIDDriver wiki!
+
+https://stackoverflow.com/questions/57200003/how-to-turn-a-screenshot-bitmap-to-a-cvmat
+
+https://stackoverflow.com/questions/14148758/how-to-capture-the-desktop-in-opencv-ie-turn-a-bitmap-into-a-mat/14167433#14167433
+
+https://github.com/sturkmen72/opencv_samples/blob/master/Screen-Capturing.cpp
+
