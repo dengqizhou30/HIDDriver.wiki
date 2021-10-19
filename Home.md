@@ -15,4 +15,4 @@ https://github.com/opencv/opencv/pull/16760
 https://github.com/opencv/opencv/pull/17384
 https://github.com/opencv/opencv/issues/17058
 
-https://github.com/opencv/opencv/wiki/TensorFlow-Object-Detection-API
+https://github.com/openvinotoolkit/open_model_zoo
