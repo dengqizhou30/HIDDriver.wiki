@@ -6,3 +6,9 @@ https://stackoverflow.com/questions/14148758/how-to-capture-the-desktop-in-openc
 
 https://github.com/sturkmen72/opencv_samples/blob/master/Screen-Capturing.cpp
 
+
+
+
+
+https://github.com/opencv/opencv/wiki/TensorFlow-Object-Detection-API
+
